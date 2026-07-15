@@ -1,0 +1,69 @@
+# ==========================================
+# 🛑 Secrets, Environment, and Credentials
+# ==========================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cert
+*.secret
+credentials.json
+
+# ==========================================
+# 📦 Dependencies and Package Managers
+# ==========================================
+node_modules/
+jspm_packages/
+web_modules/
+.pnp
+.pnp.js
+.venv/
+venv/
+env/
+lib/
+lib64/
+bin/
+include/
+share/
+vendor/
+
+# ==========================================
+# 🚀 Build Outputs and Distribution
+# ==========================================
+dist/
+build/
+out/
+target/
+*.exe
+*.dll
+*.so
+*.dylib
+*.jar
+*.war
+
+# ==========================================
+# 🛠️ IDEs and Text Editors
+# ==========================================
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+
+# IntelliJ / WebStorm / PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Visual Studio
+.vs/
+[Db]ebug/
+[Rr]elease/
+
+# Other Editors
+*~
+*.swp
+.DS_Store
+Thumbs.db

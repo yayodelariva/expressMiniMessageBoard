@@ -1,8 +1,10 @@
 const express = require("express");
+const { body, validationResult } = require("express-validator");
+
 const path = require("node:path");
 
 const app = express();
-const indexRouter = require("./routes/indexRouter");
+const indexRouter = require("./routes/usersRouter");
 app.set("view engine", "ejs");
 
 app.use(express.urlencoded({ extended: true }));

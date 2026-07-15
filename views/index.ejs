@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title><%= title %></title>
+  <title>Homepage</title>
 </head>
 <nav>
   <a href="/">Home</a>
@@ -12,9 +12,9 @@
 
   <% messages.forEach((message) => { %>
     <div>
-      <h2><%= message.user %></h2>
+      <h2>username: <%= message.username %></h2>
       <p><%= message.text %></p>
-      <small><%= message.added %></small>
+      <small>posted: <%= message.created_at %></small>
     </div>
     <hr>
   <% }) %>
